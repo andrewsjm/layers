@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#f6f3ee" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#141311" media="(prefers-color-scheme: dark)">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-title" content="Layers">
+  <meta name="description" content="Build layered outfits from photos of your own clothes.">
+  <title>Layers – Outfit Builder</title>
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icons/icon-192.png" type="image/png">
+  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+  <link rel="stylesheet" href="app.css">
+  <script type="module" src="js/main.js"></script>
+</head>
+<body>
+  <header class="topbar" id="topbar"></header>
+  <main id="main"></main>
+  <nav class="tabbar" aria-label="Sections">
+    <a class="tab" href="#build" data-view="build"><span class="icon" data-icon="figure"></span><span>Build</span></a>
+    <a class="tab" href="#closet" data-view="closet"><span class="icon" data-icon="hanger"></span><span>Closet</span></a>
+    <a class="tab" href="#outfits" data-view="outfits"><span class="icon" data-icon="grid"></span><span>Outfits</span></a>
+    <a class="tab" href="#more" data-view="more"><span class="icon" data-icon="moreCircle"></span><span>More</span></a>
+  </nav>
+  <input type="file" id="photo-input" accept="image/*" multiple hidden>
+  <input type="file" id="backup-input" accept=".json,application/json" hidden>
+  <noscript><p style="padding:24px">This app needs JavaScript turned on.</p></noscript>
+</body>
+</html>
